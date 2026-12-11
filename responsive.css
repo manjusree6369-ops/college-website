@@ -1,0 +1,178 @@
+/* ==========================================================================
+   C. Abdul Hakeem College of Engineering and Technology (CAHCET)
+   Responsive Breakpoints (Desktop, Tablet, Mobile)
+   ========================================================================== */
+
+/* Large Tablets & Small Laptops */
+@media (max-width: 1140px) {
+  .brand-accreditation {
+    display: none;
+  }
+
+  .nav-link {
+    padding: 12px 9px;
+    font-size: 0.82rem;
+  }
+
+  .footer-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Tablets */
+@media (max-width: 960px) {
+  .mobile-toggle {
+    display: inline-flex;
+  }
+
+  .main-nav-wrap {
+    padding: 8px 0;
+  }
+
+  .nav-menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: var(--navy-950);
+    flex-direction: column;
+    align-items: stretch;
+    padding: 14px 20px 22px;
+    border-top: 2px solid var(--gold-500);
+    box-shadow: var(--shadow-lg);
+    max-height: 75vh;
+    overflow-y: auto;
+  }
+
+  .nav-menu.open {
+    display: flex;
+  }
+
+  .nav-link {
+    padding: 12px 10px;
+    justify-content: space-between;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  }
+
+  .nav-link::after {
+    display: none;
+  }
+
+  .nav-login-btn {
+    margin: 10px 0 0;
+    justify-content: center;
+  }
+
+  .dropdown-menu {
+    position: static;
+    opacity: 1;
+    visibility: visible;
+    transform: none;
+    box-shadow: none;
+    border: none;
+    background: rgba(255, 255, 255, 0.05);
+    display: none;
+    border-radius: 6px;
+    margin: 4px 0 8px;
+  }
+
+  .nav-item.has-dropdown.open > .dropdown-menu {
+    display: block;
+  }
+
+  .dropdown-menu a {
+    color: #e2e8f0;
+    padding: 9px 16px;
+  }
+
+  .dropdown-menu a:hover {
+    background: rgba(212, 175, 55, 0.18);
+    color: var(--gold-400);
+  }
+
+  .stats-grid,
+  .grid-4 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .grid-3 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .split-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .stat-item {
+    border-right: none;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  }
+
+  .stat-item:nth-last-child(-n + 2) {
+    border-bottom: none;
+  }
+}
+
+/* Mobile Devices */
+@media (max-width: 640px) {
+  .section {
+    padding: 52px 0;
+  }
+
+  .container {
+    padding: 0 16px;
+  }
+
+  .top-utility-bar {
+    font-size: 0.75rem;
+  }
+
+  .brand-text h1,
+  .brand-text .college-title {
+    font-size: 1.02rem;
+  }
+
+  .brand-logo {
+    width: 46px;
+    height: 46px;
+  }
+
+  .hero-slider {
+    min-height: 480px;
+  }
+
+  .slider-arrow {
+    display: none;
+  }
+
+  .stats-grid,
+  .grid-2,
+  .grid-3,
+  .grid-4,
+  .form-grid,
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .stat-item:nth-last-child(-n + 2) {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  }
+
+  .stat-item:last-child {
+    border-bottom: none;
+  }
+
+  .bar-row {
+    grid-template-columns: 75px 1fr 52px;
+    font-size: 0.82rem;
+  }
+
+  .form-card {
+    padding: 20px;
+  }
+
+  .split-image-box img {
+    height: 270px;
+  }
+}

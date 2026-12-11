@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Portal Login | C. Abdul Hakeem College of Engineering and Technology</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="responsive.css" />
+</head>
+<body>
+  <div class="top-utility-bar">
+    <div class="container top-utility-inner">
+      <div class="top-contact-links">
+        <span>&#9742; +91 4172 267387</span>
+        <a href="mailto:erp@cahcet.edu.in">&#9993; erp@cahcet.edu.in</a>
+        <span>&#9873; CAHCET Student ERP Portal</span>
+      </div>
+      <div class="top-actions">
+        <button type="button" class="icon-btn" id="openSearchBtn">&#128269; Search</button>
+        <button type="button" class="icon-btn" id="themeToggle">&#9790; Dark Mode</button>
+      </div>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container">
+      <div class="brand-bar">
+        <a href="index.html" class="brand-logo-wrap">
+          <img src="logo.png" alt="CAHCET Logo" class="brand-logo" />
+          <div class="brand-text">
+            <div class="college-title">C. Abdul Hakeem College of Engineering &amp; Technology</div>
+            <p>Affiliated to Anna University, Chennai &bull; Approved by AICTE, New Delhi</p>
+          </div>
+        </a>
+        <div class="brand-accreditation">
+          <div class="accred-pill"><strong>TNEA Code</strong> 1503</div>
+          <div class="accred-pill"><strong>NAAC &amp; NBA</strong> Accredited</div>
+        </div>
+      </div>
+
+      <nav class="main-nav-wrap" aria-label="Primary Navigation">
+        <button type="button" class="mobile-toggle" id="mobileMenuToggle" aria-expanded="false" aria-controls="primaryNavMenu">&#9776; Menu</button>
+        <ul class="nav-menu" id="primaryNavMenu">
+          <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+          <li class="nav-item has-dropdown">
+            <a href="about.html" class="nav-link">About Us &#9662;</a>
+            <ul class="dropdown-menu">
+              <li><a href="about.html#history">College History</a></li>
+              <li><a href="about.html#management">About Management</a></li>
+              <li><a href="about.html#vision-mission">Vision &amp; Mission</a></li>
+              <li><a href="about.html#messages">Chairman &amp; Principal</a></li>
+              <li><a href="about.html#achievements">Achievements</a></li>
+            </ul>
+          </li>
+          <li class="nav-item has-dropdown">
+            <a href="departments.html" class="nav-link">Departments &#9662;</a>
+            <ul class="dropdown-menu">
+              <li><a href="departments.html">All Departments Overview</a></li>
+              <li><a href="dept-cse.html">Computer Science &amp; Engg. (CSE)</a></li>
+              <li><a href="dept-aids.html">Artificial Intelligence &amp; DS</a></li>
+              <li><a href="dept-ece.html">Electronics &amp; Comm. Engg. (ECE)</a></li>
+              <li><a href="dept-eee.html">Electrical &amp; Electronics (EEE)</a></li>
+              <li><a href="dept-mech.html">Mechanical Engineering</a></li>
+              <li><a href="dept-civil.html">Civil Engineering</a></li>
+            </ul>
+          </li>
+          <li class="nav-item has-dropdown">
+            <a href="academics.html" class="nav-link">Academics &#9662;</a>
+            <ul class="dropdown-menu">
+              <li><a href="academics.html#ug-pg">UG &amp; PG Courses</a></li>
+              <li><a href="academics.html#calendar">Academic Calendar</a></li>
+              <li><a href="academics.html#syllabus">Syllabus &amp; Regulations</a></li>
+              <li><a href="academics.html#exams">Examination Details</a></li>
+            </ul>
+          </li>
+          <li class="nav-item has-dropdown">
+            <a href="admissions.html" class="nav-link">Admissions &#9662;</a>
+            <ul class="dropdown-menu">
+              <li><a href="admissions.html#info">Admission Process</a></li>
+              <li><a href="admissions.html#fees">Courses &amp; Fee Structure</a></li>
+              <li><a href="admissions.html#apply">Online Application Form</a></li>
+              <li><a href="admissions.html#register">Student Registration</a></li>
+            </ul>
+          </li>
+          <li class="nav-item"><a href="faculty.html" class="nav-link">Faculty</a></li>
+          <li class="nav-item"><a href="facilities.html" class="nav-link">Facilities</a></li>
+          <li class="nav-item"><a href="placements.html" class="nav-link">Placements</a></li>
+          <li class="nav-item"><a href="events.html" class="nav-link">Events</a></li>
+          <li class="nav-item"><a href="gallery.html" class="nav-link">Gallery</a></li>
+          <li class="nav-item"><a href="contact.html" class="nav-link">Contact Us</a></li>
+          <li class="nav-item"><a href="login.html" class="nav-link nav-login-btn">Login</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-banner">
+    <div class="container">
+      <h1>Student Login &amp; Academic Portal</h1>
+      <div class="breadcrumb">
+        <a href="index.html">Home</a> <span>/</span> <span class="current">Student Login</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Login Card Section -->
+  <section class="section" id="loginCardSection">
+    <div class="container" style="max-width:540px;">
+      <div class="form-card reveal">
+        <div style="text-align:center; margin-bottom:22px;">
+          <img src="logo.png" alt="CAHCET Crest" style="width:68px; height:68px; margin:0 auto 12px; border-radius:10px;" />
+          <h2 style="font-family:var(--font-serif);">Student ERP Sign In</h2>
+          <p style="font-size:0.9rem; color:var(--text-secondary);">Access attendance, internal marks, timetable &amp; fee receipts.</p>
+        </div>
+
+        <div style="background:var(--gold-100); border:1px solid rgba(212,175,55,0.45); border-radius:8px; padding:12px 14px; font-size:0.86rem; margin-bottom:20px;">
+          <strong>Demo Student Credentials:</strong><br />
+          Username: <code>21CAHCET042</code> &bull; Password: <code>hakeem@2026</code>
+          <div style="margin-top:8px;">
+            <button type="button" id="fillDemoCredentials" class="btn btn-outline btn-sm">Use Demo Credentials</button>
+          </div>
+        </div>
+
+        <form id="studentLoginForm" novalidate>
+          <div class="form-group">
+            <label for="loginUsername" class="form-label">Register Number / Username *</label>
+            <input type="text" id="loginUsername" class="form-control" placeholder="e.g., 21CAHCET042" required />
+            <span class="error-msg"></span>
+          </div>
+          <div class="form-group">
+            <label for="loginPassword" class="form-label">Password *</label>
+            <input type="password" id="loginPassword" class="form-control" placeholder="Enter your password" required />
+            <span class="error-msg"></span>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%;">Login to Student Dashboard</button>
+          <div id="loginFeedback" class="form-feedback" aria-live="polite"></div>
+        </form>
+
+        <p style="text-align:center; margin-top:18px; font-size:0.88rem; color:var(--text-secondary);">
+          New student? <a href="admissions.html#register" style="color:var(--gold-600); font-weight:700;">Register for Portal Access</a>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Student Dashboard Demo (shown after login) -->
+  <section class="section dashboard-shell" id="studentDashboard">
+    <div class="container">
+      <div class="dash-banner">
+        <div>
+          <span class="section-badge" style="margin-bottom:8px;">CAHCET Student ERP &bull; Active Session</span>
+          <h2 id="dashStudentName" style="font-family:var(--font-serif);">Aaravindh Krishnan</h2>
+          <p id="dashStudentReg" style="color:#e2e8f0;">21CAHCET042 | B.E. Computer Science and Engineering (III Year)</p>
+        </div>
+        <button type="button" id="studentLogoutBtn" class="btn btn-primary btn-sm">Logout &rarr;</button>
+      </div>
+
+      <div class="grid-4" style="margin-bottom:32px;">
+        <div class="card" style="text-align:center;">
+          <div class="stat-number" style="color:var(--navy-900);">91.8%</div>
+          <p style="font-weight:600; margin-top:6px;">Overall Attendance</p>
+        </div>
+        <div class="card" style="text-align:center;">
+          <div class="stat-number" style="color:var(--navy-900);">8.94</div>
+          <p style="font-weight:600; margin-top:6px;">Current CGPA</p>
+        </div>
+        <div class="card" style="text-align:center;">
+          <div class="stat-number" style="color:var(--navy-900);">0</div>
+          <p style="font-weight:600; margin-top:6px;">Active Arrears</p>
+        </div>
+        <div class="card" style="text-align:center;">
+          <div class="stat-number" style="color:var(--success);">Paid</div>
+          <p style="font-weight:600; margin-top:6px;">Semester Tuition Status</p>
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <h3 style="margin-bottom:16px;">Subject-Wise Attendance &amp; Internal Marks</h3>
+          <div class="bar-chart">
+            <div class="bar-row"><span>CS3501 Comp. Net</span><div class="bar-track"><div class="bar-fill" style="width:94%;"></div></div><span>94%</span></div>
+            <div class="bar-row"><span>CS3591 Compiler</span><div class="bar-track"><div class="bar-fill" style="width:90%;"></div></div><span>90%</span></div>
+            <div class="bar-row"><span>CS3551 Dist. Sys</span><div class="bar-track"><div class="bar-fill" style="width:88%;"></div></div><span>88%</span></div>
+            <div class="bar-row"><span>CCS335 Cloud Comp</span><div class="bar-track"><div class="bar-fill" style="width:95%;"></div></div><span>95%</span></div>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3 style="margin-bottom:14px;">Today's Class Timetable &amp; Notices</h3>
+          <div class="table-responsive">
+            <table>
+              <thead><tr><th>Time</th><th>Course</th><th>Room</th></tr></thead>
+              <tbody>
+                <tr><td>09:00 AM</td><td>Computer Networks</td><td>CS-301</td></tr>
+                <tr><td>10:45 AM</td><td>Compiler Design</td><td>CS-304</td></tr>
+                <tr><td>01:30 PM</td><td>Cloud Computing Lab</td><td>Cloud Lab II</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div><strong style="color:#fff; font-family:var(--font-serif);">C. Abdul Hakeem College of Engineering &amp; Technology</strong><p style="font-size:0.9rem; margin-top:10px;">Managed by MMES. Shaping future-ready engineers since 1998.</p></div>
+      <div><h4 class="footer-heading">Quick Links</h4><ul class="footer-links"><li><a href="about.html">About Us</a></li><li><a href="departments.html">Departments</a></li><li><a href="academics.html">Academics</a></li><li><a href="admissions.html">Admissions</a></li></ul></div>
+      <div><h4 class="footer-heading">Campus</h4><ul class="footer-links"><li><a href="faculty.html">Faculty</a></li><li><a href="facilities.html">Facilities</a></li><li><a href="placements.html">Placements</a></li><li><a href="contact.html">Contact Us</a></li></ul></div>
+      <div><h4 class="footer-heading">ERP Helpdesk</h4><ul class="footer-links"><li>Hakeem Nagar, Melvisharam, Ranipet - 632509</li><li>Phone: +91 4172 267387</li><li>Email: erp@cahcet.edu.in</li></ul></div>
+    </div>
+    <div class="footer-bottom"><div class="container">&copy; 2026 CAHCET. All Rights Reserved.</div></div>
+  </footer>
+
+  <div class="modal-backdrop" id="searchModal" role="dialog" aria-modal="true" aria-labelledby="searchTitle">
+    <div class="modal-box"><div class="modal-head"><h3 id="searchTitle">&#128269; Search CAHCET Website</h3><button type="button" class="modal-close" data-close-modal>&times;</button></div><div class="modal-body"><input type="search" id="globalSearchInput" class="form-control" placeholder="Search departments, fees, syllabus..." /><div class="search-results-list" id="globalSearchResults"></div></div></div>
+  </div>
+  <button type="button" class="back-to-top" id="backToTop" aria-label="Back to top">&#8593;</button>
+  <script src="script.js"></script>
+  <script src="validation.js"></script>
+</body>
+</html>

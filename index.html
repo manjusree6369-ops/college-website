@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="C. Abdul Hakeem College of Engineering and Technology (CAHCET) - Premier Engineering Institution in Melvisharam, Tamil Nadu." />
+  <title>Home | C. Abdul Hakeem College of Engineering and Technology</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="responsive.css" />
+</head>
+<body>
+  <!-- Top Utility Bar -->
+  <div class="top-utility-bar">
+    <div class="container top-utility-inner">
+      <div class="top-contact-links">
+        <span>&#9742; +91 4172 267387</span>
+        <a href="mailto:admissions@cahcet.edu.in">&#9993; admissions@cahcet.edu.in</a>
+        <span>&#9873; Melvisharam, Ranipet - 632509</span>
+      </div>
+      <div class="top-actions">
+        <button type="button" class="icon-btn" id="openAnnouncementBtn">&#128276; Notices</button>
+        <button type="button" class="icon-btn" id="openSearchBtn">&#128269; Search</button>
+        <button type="button" class="icon-btn" id="themeToggle">&#9790; Dark Mode</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header & Navigation -->
+  <header class="site-header">
+    <div class="container">
+      <div class="brand-bar">
+        <a href="index.html" class="brand-logo-wrap">
+          <img src="logo.png" alt="CAHCET Logo" class="brand-logo" />
+          <div class="brand-text">
+            <div class="college-title">C. Abdul Hakeem College of Engineering &amp; Technology</div>
+            <p>Affiliated to Anna University, Chennai &bull; Approved by AICTE, New Delhi</p>
+          </div>
+        </a>
+        <div class="brand-accreditation">
+          <div class="accred-pill"><strong>TNEA Code</strong> 1503</div>
+          <div class="accred-pill"><strong>NAAC &amp; NBA</strong> Accredited</div>
+        </div>
+      </div>
+
+      <nav class="main-nav-wrap" aria-label="Primary Navigation">
+        <button type="button" class="mobile-toggle" id="mobileMenuToggle" aria-expanded="false" aria-controls="primaryNavMenu">
+          &#9776; Menu
+        </button>
+        <ul class="nav-menu" id="primaryNavMenu">
+          <li class="nav-item"><a href="index.html" class="nav-link active">Home</a></li>
+          <li class="nav-item has-dropdown">
+            <a href="about.html" class="nav-link">About Us &#9662;</a>
+            <ul class="dropdown-menu">
+              <li><a href="about.html#history">College History</a></li>
+              <li><a href="about.html#management">About Management</a></li>
+              <li><a href="about.html#vision-mission">Vision &amp; Mission</a></li>
+              <li><a href="about.html#messages">Chairman &amp; Principal</a></li>
+              <li><a href="about.html#achievements">Achievements</a></li>
+            </ul>
+          </li>
+          <li class="nav-item has-dropdown">
+            <a href="departments.html" class="nav-link">Departments &#9662;</a>
+            <ul class="dropdown-menu">
+              <li><a href="departments.html">All Departments Overview</a></li>
+              <li><a href="dept-cse.html">Computer Science &amp; Engg. (CSE)</a></li>
+              <li><a href="dept-aids.html">Artificial Intelligence &amp; DS</a></li>
+              <li><a href="dept-ece.html">Electronics &amp; Comm. Engg. (ECE)</a></li>
+              <li><a href="dept-eee.html">Electrical &amp; Electronics (EEE)</a></li>
+              <li><a href="dept-mech.html">Mechanical Engineering</a></li>
+              <li><a href="dept-civil.html">Civil Engineering</a></li>
+            </ul>
+          </li>
+          <li class="nav-item has-dropdown">
+            <a href="academics.html" class="nav-link">Academics &#9662;</a>
+            <ul class="dropdown-menu">
+              <li><a href="academics.html#ug-pg">UG &amp; PG Courses</a></li>
+              <li><a href="academics.html#calendar">Academic Calendar</a></li>
+              <li><a href="academics.html#syllabus">Syllabus &amp; Regulations</a></li>
+              <li><a href="academics.html#exams">Examination Details</a></li>
+            </ul>
+          </li>
+          <li class="nav-item has-dropdown">
+            <a href="admissions.html" class="nav-link">Admissions &#9662;</a>
+            <ul class="dropdown-menu">
+              <li><a href="admissions.html#info">Admission Process</a></li>
+              <li><a href="admissions.html#fees">Courses &amp; Fee Structure</a></li>
+              <li><a href="admissions.html#apply">Online Application Form</a></li>
+              <li><a href="admissions.html#register">Student Registration</a></li>
+            </ul>
+          </li>
+          <li class="nav-item"><a href="faculty.html" class="nav-link">Faculty</a></li>
+          <li class="nav-item"><a href="facilities.html" class="nav-link">Facilities</a></li>
+          <li class="nav-item"><a href="placements.html" class="nav-link">Placements</a></li>
+          <li class="nav-item"><a href="events.html" class="nav-link">Events</a></li>
+          <li class="nav-item"><a href="gallery.html" class="nav-link">Gallery</a></li>
+          <li class="nav-item"><a href="contact.html" class="nav-link">Contact Us</a></li>
+          <li class="nav-item"><a href="login.html" class="nav-link nav-login-btn">Login</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Live Announcement Ticker -->
+  <div class="announcement-ticker">
+    <div class="container ticker-wrap">
+      <span class="ticker-label">Latest</span>
+      <div class="ticker-track">
+        <div class="ticker-content">
+          Admissions Open for Academic Year 2026-27 (B.E. / B.Tech / M.E. / MBA) &bull; National Level Technical Symposium "HAKEEM-TECH 2026" on Oct 18 &bull; 94.6% Placement Record with Top Package 18.5 LPA &bull; Anna University Rank Holders Felicitated &bull; Admissions Open for Academic Year 2026-27 (B.E. / B.Tech / M.E. / MBA) &bull;
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Hero Banner Slider -->
+  <section class="hero-slider" id="heroSlider">
+    <div class="hero-slides">
+      <div class="hero-slide active" style="background-image: url('banner.jpg');"></div>
+      <div class="hero-slide" style="background-image: url('campus.jpg');"></div>
+      <div class="hero-slide" style="background-image: url('symposium.jpg');"></div>
+    </div>
+
+    <button type="button" class="slider-arrow slider-prev" aria-label="Previous slide">&#10094;</button>
+    <button type="button" class="slider-arrow slider-next" aria-label="Next slide">&#10095;</button>
+
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-kicker">&#9733; Est. 1998 &bull; Excellence in Engineering Education</div>
+        <h1 class="hero-title">Shaping Future Innovators at <span>CAHCET</span></h1>
+        <p class="hero-desc">
+          C. Abdul Hakeem College of Engineering and Technology blends rigorous academic foundations, cutting-edge research laboratories, and values-driven mentorship to empower global engineers.
+        </p>
+        <div class="hero-cta-group">
+          <a href="admissions.html#apply" class="btn btn-primary">Apply for Admissions 2026 &rarr;</a>
+          <a href="departments.html" class="btn btn-outline-light">Explore Departments</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="slider-controls">
+      <button type="button" class="slider-dot active" aria-label="Slide 1"></button>
+      <button type="button" class="slider-dot" aria-label="Slide 2"></button>
+      <button type="button" class="slider-dot" aria-label="Slide 3"></button>
+    </div>
+  </section>
+
+  <!-- Key Institutional Metrics -->
+  <section class="stats-strip">
+    <div class="container stats-grid">
+      <div class="stat-item">
+        <div class="stat-number" data-count="28" data-suffix="+">28+</div>
+        <div class="stat-label">Years of Academic Legacy</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number" data-count="94.6" data-suffix="%">94.6%</div>
+        <div class="stat-label">Campus Placement Rate</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number" data-count="185" data-suffix="+">185+</div>
+        <div class="stat-label">Recruiting Corporate Partners</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number" data-count="3200" data-suffix="+">3200+</div>
+        <div class="stat-label">Students &amp; Research Scholars</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Welcome & About College Introduction -->
+  <section class="section">
+    <div class="container split-grid">
+      <div class="reveal">
+        <span class="section-badge">Welcome to Our College</span>
+        <h2 class="section-title">A Tradition of Engineering Merit &amp; Character</h2>
+        <p style="color: var(--text-secondary); margin-bottom: 16px;">
+          Established in 1998 by the Melvisharam Muslim Educational Society (MMES), <strong>C. Abdul Hakeem College of Engineering and Technology (CAHCET)</strong> stands as a premier technical institution spread across a lush 65-acre eco-friendly campus along NH-48 in Ranipet District, Tamil Nadu.
+        </p>
+        <p style="color: var(--text-secondary); margin-bottom: 24px;">
+          Approved by AICTE and affiliated with Anna University, Chennai, CAHCET offers AICTE-accredited undergraduate and postgraduate programs backed by industry-sponsored laboratories, experienced Ph.D. faculty, and a dedicated Training &amp; Placement Cell.
+        </p>
+        <div style="display:flex; gap:12px; flex-wrap:wrap;">
+          <a href="about.html" class="btn btn-navy">Read Our Full Story</a>
+          <a href="facilities.html" class="btn btn-outline">Tour Campus Facilities</a>
+        </div>
+      </div>
+
+      <div class="split-image-box reveal">
+        <img src="campus.jpg" alt="Students walking on CAHCET campus" />
+        <div class="experience-badge">
+          <strong>65 Acres</strong>
+          <span>Smart Green Campus</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Vision & Mission -->
+  <section class="section section-alt">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-badge">Guiding Principles</span>
+        <h2 class="section-title">Our Vision &amp; Mission</h2>
+        <p class="section-subtitle">Rooted in integrity, innovation, and inclusive technical empowerment.</p>
+      </div>
+
+      <div class="grid-2">
+        <div class="card vm-card reveal">
+          <div class="card-icon">&#127775;</div>
+          <h3>Our Vision</h3>
+          <p>
+            To emerge as a globally respected center of excellence in engineering education and applied research, cultivating ethical, socially conscious technologists who lead sustainable industrial transformation.
+          </p>
+        </div>
+
+        <div class="card vm-card reveal">
+          <div class="card-icon">&#127919;</div>
+          <h3>Our Mission</h3>
+          <ul class="vm-list">
+            <li>Deliver outcome-based engineering education aligned with global industry standards.</li>
+            <li>Foster interdisciplinary research, entrepreneurship, and patentable student innovations.</li>
+            <li>Instill professional ethics, leadership, and lifelong learning among students from diverse backgrounds.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Courses Offered -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-badge">Academic Programs</span>
+        <h2 class="section-title">Courses Offered</h2>
+        <p class="section-subtitle">Industry-aligned B.E., B.Tech., M.E., and MBA programs designed for tomorrow's leaders.</p>
+      </div>
+
+      <div class="grid-3">
+        <div class="card reveal">
+          <div class="card-icon">&#128187;</div>
+          <h3>Computer Science &amp; Engg.</h3>
+          <p>Full-stack engineering, cloud computing, cybersecurity, and distributed algorithms. (Intake: 180)</p>
+          <a href="dept-cse.html" class="btn btn-outline btn-sm" style="margin-top:16px;">View Department &rarr;</a>
+        </div>
+        <div class="card reveal">
+          <div class="card-icon">&#129302;</div>
+          <h3>AI &amp; Data Science</h3>
+          <p>Machine learning, deep neural networks, big data analytics, and generative AI systems. (Intake: 120)</p>
+          <a href="dept-aids.html" class="btn btn-outline btn-sm" style="margin-top:16px;">View Department &rarr;</a>
+        </div>
+        <div class="card reveal">
+          <div class="card-icon">&#128225;</div>
+          <h3>Electronics &amp; Comm. Engg.</h3>
+          <p>VLSI design, embedded IoT, 5G wireless systems, and digital signal processing. (Intake: 120)</p>
+          <a href="dept-ece.html" class="btn btn-outline btn-sm" style="margin-top:16px;">View Department &rarr;</a>
+        </div>
+        <div class="card reveal">
+          <div class="card-icon">&#9889;</div>
+          <h3>Electrical &amp; Electronics Engg.</h3>
+          <p>Smart grids, electric vehicles, power electronics, and renewable energy automation. (Intake: 60)</p>
+          <a href="dept-eee.html" class="btn btn-outline btn-sm" style="margin-top:16px;">View Department &rarr;</a>
+        </div>
+        <div class="card reveal">
+          <div class="card-icon">&#9881;</div>
+          <h3>Mechanical Engineering</h3>
+          <p>CAD/CAM robotics, thermal engineering, additive manufacturing, and mechatronics. (Intake: 120)</p>
+          <a href="dept-mech.html" class="btn btn-outline btn-sm" style="margin-top:16px;">View Department &rarr;</a>
+        </div>
+        <div class="card reveal">
+          <div class="card-icon">&#127959;</div>
+          <h3>Civil Engineering</h3>
+          <p>Structural analysis, sustainable green buildings, geotechnical &amp; smart city infrastructure. (Intake: 60)</p>
+          <a href="dept-civil.html" class="btn btn-outline btn-sm" style="margin-top:16px;">View Department &rarr;</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Latest Announcements & Upcoming Events -->
+  <section class="section section-alt">
+    <div class="container grid-2">
+      <div class="notice-board reveal">
+        <div class="notice-header">
+          <h3>&#128227; Latest Announcements</h3>
+          <a href="academics.html#exams" style="color:var(--gold-400); font-size:0.85rem;">View All &rarr;</a>
+        </div>
+        <div class="notice-list">
+          <div class="notice-item">
+            <div class="date-box"><strong>15</strong><span>Oct</span></div>
+            <div>
+              <h4 style="font-size:0.98rem;">B.E. / B.Tech Admissions 2026-27 Counseling Schedule</h4>
+              <p style="font-size:0.86rem; color:var(--text-secondary);">Management &amp; TNEA quota document verification starts Monday at Main Block.</p>
+            </div>
+          </div>
+          <div class="notice-item">
+            <div class="date-box"><strong>22</strong><span>Oct</span></div>
+            <div>
+              <h4 style="font-size:0.98rem;">Anna University Odd Semester Practical Timetable</h4>
+              <p style="font-size:0.86rem; color:var(--text-secondary);">Final lab examination batches published in the Student Login portal.</p>
+            </div>
+          </div>
+          <div class="notice-item">
+            <div class="date-box"><strong>02</strong><span>Nov</span></div>
+            <div>
+              <h4 style="font-size:0.98rem;">Merit Scholarship Applications Open</h4>
+              <p style="font-size:0.86rem; color:var(--text-secondary);">MMES Merit-cum-Means tuition waiver forms available at Scholarship Cell.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="notice-board reveal">
+        <div class="notice-header">
+          <h3>&#128197; Upcoming Events</h3>
+          <a href="events.html" style="color:var(--gold-400); font-size:0.85rem;">All Events &rarr;</a>
+        </div>
+        <div class="notice-list">
+          <div class="notice-item">
+            <div class="date-box"><strong>18</strong><span>Oct</span></div>
+            <div>
+              <h4 style="font-size:0.98rem;">HAKEEM-TECH 2026 National Symposium</h4>
+              <p style="font-size:0.86rem; color:var(--text-secondary);">Paper presentation, 24-hour AI Hackathon &amp; Robo-Wars at Central Auditorium.</p>
+            </div>
+          </div>
+          <div class="notice-item">
+            <div class="date-box"><strong>29</strong><span>Oct</span></div>
+            <div>
+              <h4 style="font-size:0.98rem;">Cloud &amp; Generative AI Industry Workshop</h4>
+              <p style="font-size:0.86rem; color:var(--text-secondary);">Hands-on bootcamp led by senior architects from TCS &amp; Zoho Corp.</p>
+            </div>
+          </div>
+          <div class="notice-item">
+            <div class="date-box"><strong>12</strong><span>Nov</span></div>
+            <div>
+              <h4 style="font-size:0.98rem;">Annual Inter-Collegiate Sports Meet</h4>
+              <p style="font-size:0.86rem; color:var(--text-secondary);">Track &amp; field, cricket, basketball, and athletics at CAHCET Stadium.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Placement Highlights -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-badge">Career Success</span>
+        <h2 class="section-title">Placement Highlights 2025-26</h2>
+        <p class="section-subtitle">Consistent career launches across global software, core engineering, and consulting leaders.</p>
+      </div>
+
+      <div class="grid-3 reveal" style="margin-bottom:36px;">
+        <div class="card" style="text-align:center;">
+          <div class="stat-number" style="color:var(--navy-900);">18.5 LPA</div>
+          <p style="font-weight:600; margin-top:6px;">Highest Package Offered</p>
+        </div>
+        <div class="card" style="text-align:center;">
+          <div class="stat-number" style="color:var(--navy-900);">6.4 LPA</div>
+          <p style="font-weight:600; margin-top:6px;">Average Dream Offer</p>
+        </div>
+        <div class="card" style="text-align:center;">
+          <div class="stat-number" style="color:var(--navy-900);">740+</div>
+          <p style="font-weight:600; margin-top:6px;">Total Job Offers Secured</p>
+        </div>
+      </div>
+
+      <div class="recruiter-grid reveal">
+        <div class="recruiter-pill">TCS Digital</div>
+        <div class="recruiter-pill">Infosys</div>
+        <div class="recruiter-pill">Zoho Corp</div>
+        <div class="recruiter-pill">Cognizant</div>
+        <div class="recruiter-pill">Wipro</div>
+        <div class="recruiter-pill">Ashok Leyland</div>
+        <div class="recruiter-pill">L&amp;T Construction</div>
+        <div class="recruiter-pill">Bosch Global</div>
+      </div>
+
+      <div style="text-align:center; margin-top:32px;">
+        <a href="placements.html" class="btn btn-primary">Explore Placement Records &rarr;</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Student Testimonials -->
+  <section class="section section-alt">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-badge">Student Voices</span>
+        <h2 class="section-title">Student Testimonials</h2>
+        <p class="section-subtitle">Hear from our graduates thriving in leading global enterprises.</p>
+      </div>
+
+      <div class="grid-3">
+        <div class="card testimonial-card reveal">
+          <div class="quote-mark">&ldquo;</div>
+          <p>
+            The coding clubs and dedicated placement bootcamps at CAHCET helped me sharpen my algorithms and secure a Product Engineer offer at Zoho right in my 7th semester.
+          </p>
+          <div class="student-meta">
+            <div class="student-avatar">FA</div>
+            <div>
+              <strong>Farhan Ahmed S.</strong>
+              <div style="font-size:0.82rem; color:var(--text-muted);">B.E. CSE (2025) &bull; Zoho Corp</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card testimonial-card reveal">
+          <div class="quote-mark">&ldquo;</div>
+          <p>
+            Our VLSI and Embedded Systems labs gave me hands-on confidence with real industry hardware. The faculty mentors supported my research paper all the way to IEEE publication.
+          </p>
+          <div class="student-meta">
+            <div class="student-avatar">PK</div>
+            <div>
+              <strong>Priyadharshini K.</strong>
+              <div style="font-size:0.82rem; color:var(--text-muted);">B.E. ECE (2025) &bull; Bosch Global</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card testimonial-card reveal">
+          <div class="quote-mark">&ldquo;</div>
+          <p>
+            From hostel hospitality to national robotics competitions, CAHCET shaped both my technical skill and leadership mindset. Proud to represent Mechanical Engineering.
+          </p>
+          <div class="student-meta">
+            <div class="student-avatar">VR</div>
+            <div>
+              <strong>Vigneshwaran R.</strong>
+              <div style="font-size:0.82rem; color:var(--text-muted);">B.E. Mechanical (2024) &bull; Ashok Leyland</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <div style="display:flex; align-items:center; gap:12px; margin-bottom:14px;">
+          <img src="logo.png" alt="CAHCET Crest" style="width:48px; height:48px; border-radius:8px; background:#fff; padding:2px;" />
+          <strong style="color:#fff; font-family:var(--font-serif); font-size:1.05rem;">C. Abdul Hakeem College of Engineering &amp; Technology</strong>
+        </div>
+        <p style="font-size:0.9rem; line-height:1.7;">
+          Managed by Melvisharam Muslim Educational Society (MMES). Committed to nurturing technically competent and socially responsible engineers since 1998.
+        </p>
+      </div>
+
+      <div>
+        <h4 class="footer-heading">Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="about.html">About CAHCET</a></li>
+          <li><a href="departments.html">Departments</a></li>
+          <li><a href="academics.html">Academics &amp; Syllabus</a></li>
+          <li><a href="admissions.html">Admissions 2026</a></li>
+          <li><a href="placements.html">Placement Cell</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="footer-heading">Campus &amp; Portal</h4>
+        <ul class="footer-links">
+          <li><a href="faculty.html">Faculty Directory</a></li>
+          <li><a href="facilities.html">Facilities &amp; Hostel</a></li>
+          <li><a href="events.html">Events &amp; Symposium</a></li>
+          <li><a href="gallery.html">Photo &amp; Video Gallery</a></li>
+          <li><a href="login.html">Student Login Portal</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="footer-heading">Contact Details</h4>
+        <ul class="footer-links">
+          <li>Hakeem Nagar, Melvisharam, Ranipet District, Tamil Nadu - 632509</li>
+          <li>Phone: +91 4172 267387 / 267388</li>
+          <li>Email: principal@cahcet.edu.in</li>
+          <li><a href="contact.html" style="color:var(--gold-400); font-weight:600;">Get Directions &amp; Inquiry &rarr;</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        &copy; 2026 C. Abdul Hakeem College of Engineering and Technology (CAHCET). All Rights Reserved.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Announcement Popup Modal -->
+  <div class="modal-backdrop" id="announcementModal" data-auto-open="true" role="dialog" aria-modal="true" aria-labelledby="announceTitle">
+    <div class="modal-box">
+      <div class="modal-head">
+        <h3 id="announceTitle">&#128227; Important College Announcement</h3>
+        <button type="button" class="modal-close" data-close-modal aria-label="Close popup">&times;</button>
+      </div>
+      <div class="modal-body">
+        <span class="media-card-meta">Admissions 2026-27</span>
+        <h4 style="font-size:1.25rem; margin:8px 0 12px;">Online Applications Now Open for B.E. / B.Tech &amp; PG Programs</h4>
+        <p style="color:var(--text-secondary); margin-bottom:16px;">
+          Merit scholarships up to 100% tuition fee waiver are available for high-scoring TNEA and GATE applicants. Register early for campus counseling and department tours.
+        </p>
+        <div style="display:flex; gap:12px; flex-wrap:wrap;">
+          <a href="admissions.html#apply" class="btn btn-primary">Apply Now</a>
+          <button type="button" class="btn btn-outline" data-close-modal>Dismiss</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Global Search Modal -->
+  <div class="modal-backdrop" id="searchModal" role="dialog" aria-modal="true" aria-labelledby="searchTitle">
+    <div class="modal-box">
+      <div class="modal-head">
+        <h3 id="searchTitle">&#128269; Search CAHCET Website</h3>
+        <button type="button" class="modal-close" data-close-modal aria-label="Close search">&times;</button>
+      </div>
+      <div class="modal-body">
+        <input type="search" id="globalSearchInput" class="form-control" placeholder="Search departments, fees, syllabus, placements, hostel..." />
+        <div class="search-results-list" id="globalSearchResults"></div>
+      </div>
+    </div>
+  </div>
+
+  <button type="button" class="back-to-top" id="backToTop" aria-label="Back to top">&#8593;</button>
+
+  <script src="script.js"></script>
+  <script src="validation.js"></script>
+</body>
+</html>

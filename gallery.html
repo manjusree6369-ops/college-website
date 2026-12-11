@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Photo &amp; Video Gallery | C. Abdul Hakeem College of Engineering and Technology</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="responsive.css" />
+</head>
+<body>
+  <div class="top-utility-bar">
+    <div class="container top-utility-inner">
+      <div class="top-contact-links">
+        <span>&#9742; +91 4172 267387</span>
+        <a href="mailto:info@cahcet.edu.in">&#9993; info@cahcet.edu.in</a>
+        <span>&#9873; Melvisharam, Ranipet - 632509</span>
+      </div>
+      <div class="top-actions">
+        <button type="button" class="icon-btn" id="openSearchBtn">&#128269; Search</button>
+        <button type="button" class="icon-btn" id="themeToggle">&#9790; Dark Mode</button>
+      </div>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container">
+      <div class="brand-bar">
+        <a href="index.html" class="brand-logo-wrap">
+          <img src="logo.png" alt="CAHCET Logo" class="brand-logo" />
+          <div class="brand-text">
+            <div class="college-title">C. Abdul Hakeem College of Engineering &amp; Technology</div>
+            <p>Affiliated to Anna University, Chennai &bull; Approved by AICTE, New Delhi</p>
+          </div>
+        </a>
+        <div class="brand-accreditation">
+          <div class="accred-pill"><strong>TNEA Code</strong> 1503</div>
+          <div class="accred-pill"><strong>NAAC &amp; NBA</strong> Accredited</div>
+        </div>
+      </div>
+
+      <nav class="main-nav-wrap" aria-label="Primary Navigation">
+        <button type="button" class="mobile-toggle" id="mobileMenuToggle" aria-expanded="false" aria-controls="primaryNavMenu">&#9776; Menu</button>
+        <ul class="nav-menu" id="primaryNavMenu">
+          <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+          <li class="nav-item has-dropdown">
+            <a href="about.html" class="nav-link">About Us &#9662;</a>
+            <ul class="dropdown-menu">
+              <li><a href="about.html#history">College History</a></li>
+              <li><a href="about.html#management">About Management</a></li>
+              <li><a href="about.html#vision-mission">Vision &amp; Mission</a></li>
+              <li><a href="about.html#messages">Chairman &amp; Principal</a></li>
+              <li><a href="about.html#achievements">Achievements</a></li>
+            </ul>
+          </li>
+          <li class="nav-item has-dropdown">
+            <a href="departments.html" class="nav-link">Departments &#9662;</a>
+            <ul class="dropdown-menu">
+              <li><a href="departments.html">All Departments Overview</a></li>
+              <li><a href="dept-cse.html">Computer Science &amp; Engg. (CSE)</a></li>
+              <li><a href="dept-aids.html">Artificial Intelligence &amp; DS</a></li>
+              <li><a href="dept-ece.html">Electronics &amp; Comm. Engg. (ECE)</a></li>
+              <li><a href="dept-eee.html">Electrical &amp; Electronics (EEE)</a></li>
+              <li><a href="dept-mech.html">Mechanical Engineering</a></li>
+              <li><a href="dept-civil.html">Civil Engineering</a></li>
+            </ul>
+          </li>
+          <li class="nav-item has-dropdown">
+            <a href="academics.html" class="nav-link">Academics &#9662;</a>
+            <ul class="dropdown-menu">
+              <li><a href="academics.html#ug-pg">UG &amp; PG Courses</a></li>
+              <li><a href="academics.html#calendar">Academic Calendar</a></li>
+              <li><a href="academics.html#syllabus">Syllabus &amp; Regulations</a></li>
+              <li><a href="academics.html#exams">Examination Details</a></li>
+            </ul>
+          </li>
+          <li class="nav-item has-dropdown">
+            <a href="admissions.html" class="nav-link">Admissions &#9662;</a>
+            <ul class="dropdown-menu">
+              <li><a href="admissions.html#info">Admission Process</a></li>
+              <li><a href="admissions.html#fees">Courses &amp; Fee Structure</a></li>
+              <li><a href="admissions.html#apply">Online Application Form</a></li>
+              <li><a href="admissions.html#register">Student Registration</a></li>
+            </ul>
+          </li>
+          <li class="nav-item"><a href="faculty.html" class="nav-link">Faculty</a></li>
+          <li class="nav-item"><a href="facilities.html" class="nav-link">Facilities</a></li>
+          <li class="nav-item"><a href="placements.html" class="nav-link">Placements</a></li>
+          <li class="nav-item"><a href="events.html" class="nav-link">Events</a></li>
+          <li class="nav-item"><a href="gallery.html" class="nav-link active">Gallery</a></li>
+          <li class="nav-item"><a href="contact.html" class="nav-link">Contact Us</a></li>
+          <li class="nav-item"><a href="login.html" class="nav-link nav-login-btn">Login</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-banner">
+    <div class="container">
+      <h1>Campus Photo &amp; Video Gallery</h1>
+      <div class="breadcrumb">
+        <a href="index.html">Home</a> <span>/</span> <span class="current">Gallery</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Photo Gallery -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-badge">Moments at CAHCET</span>
+        <h2 class="section-title">Photo Gallery</h2>
+        <p class="section-subtitle">Click any photograph to view in full-screen lightbox.</p>
+      </div>
+
+      <div class="filter-bar" data-filter-group="gallery">
+        <button type="button" class="filter-btn active" data-filter="all">All Photos</button>
+        <button type="button" class="filter-btn" data-filter="campus">Campus</button>
+        <button type="button" class="filter-btn" data-filter="academics">Library &amp; Labs</button>
+        <button type="button" class="filter-btn" data-filter="events">Symposium &amp; Sports</button>
+      </div>
+
+      <div class="grid-3">
+        <div class="gallery-item reveal" data-filter-item="gallery" data-category="campus" data-lightbox-src="campus-view.jpg" data-lightbox-title="CAHCET Main Academic Heritage Block at Sunset">
+          <img src="campus-view.jpg" alt="CAHCET Main Building" />
+          <div class="gallery-overlay"><span>Campus</span><h4>Main Academic Block</h4></div>
+        </div>
+
+        <div class="gallery-item reveal" data-filter-item="gallery" data-category="campus" data-lightbox-src="student-life.jpg" data-lightbox-title="Engineering Scholars Collaborating Across Campus Courtyard">
+          <img src="student-life.jpg" alt="Students on Campus" />
+          <div class="gallery-overlay"><span>Campus Life</span><h4>Student Courtyard</h4></div>
+        </div>
+
+        <div class="gallery-item reveal" data-filter-item="gallery" data-category="academics" data-lightbox-src="library.jpg" data-lightbox-title="Central Library & Digital Research Workstations">
+          <img src="library.jpg" alt="Central Library" />
+          <div class="gallery-overlay"><span>Academics</span><h4>Central Engineering Library</h4></div>
+        </div>
+
+        <div class="gallery-item reveal" data-filter-item="gallery" data-category="events" data-lightbox-src="symposium.jpg" data-lightbox-title="HAKEEM-TECH National Symposium Keynote at Main Auditorium">
+          <img src="symposium.jpg" alt="Auditorium Symposium" />
+          <div class="gallery-overlay"><span>Events</span><h4>Central Auditorium Symposium</h4></div>
+        </div>
+
+        <div class="gallery-item reveal" data-filter-item="gallery" data-category="academics" data-lightbox-src="labs.jpg" data-lightbox-title="AI & High-Performance Computing Research Hub">
+          <img src="labs.jpg" alt="AI Computing Lab" />
+          <div class="gallery-overlay"><span>Laboratories</span><h4>AI &amp; Robotics Research Lab</h4></div>
+        </div>
+
+        <div class="gallery-item reveal" data-filter-item="gallery" data-category="events" data-lightbox-src="sports.jpg" data-lightbox-title="CAHCET Multi-Sport Stadium & Athletics Track">
+          <img src="sports.jpg" alt="Sports Ground" />
+          <div class="gallery-overlay"><span>Sports</span><h4>Annual Athletic &amp; Cricket Meet</h4></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Video Gallery -->
+  <section class="section section-alt">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-badge">Campus Reels</span>
+        <h2 class="section-title">Video Gallery</h2>
+        <p class="section-subtitle">Watch campus walkthroughs, convocation highlights, and tech-fest recaps.</p>
+      </div>
+
+      <div class="grid-3">
+        <div class="card reveal">
+          <span class="media-card-meta">04:15 Mins</span>
+          <h3>CAHCET Campus Drone Tour 2026</h3>
+          <p style="margin:10px 0 16px;">Aerial tour across our 65-acre academic blocks, central library, hostels, and green gardens.</p>
+          <button type="button" class="btn btn-navy btn-sm" data-video-title="CAHCET Campus Drone Tour 2026" data-video-desc="Guided aerial walkthrough of Hakeem Nagar campus, academic wings, 250 kW solar plant, library, and sports arena.">&#9654; Watch Preview</button>
+        </div>
+
+        <div class="card reveal">
+          <span class="media-card-meta">03:40 Mins</span>
+          <h3>HAKEEM-TECH Hackathon Highlights</h3>
+          <p style="margin:10px 0 16px;">Watch student teams build AI, IoT, and clean-tech prototypes during our 24-hour innovation sprint.</p>
+          <button type="button" class="btn btn-navy btn-sm" data-video-title="HAKEEM-TECH Hackathon Highlights" data-video-desc="Recap of 45+ student teams pitching live prototypes to industry judges from TCS, Zoho, and Bosch.">&#9654; Watch Preview</button>
+        </div>
+
+        <div class="card reveal">
+          <span class="media-card-meta">05:10 Mins</span>
+          <h3>Graduation &amp; Achievers Day</h3>
+          <p style="margin:10px 0 16px;">Highlights from the 27th Graduation Ceremony honoring Anna University rank holders.</p>
+          <button type="button" class="btn btn-navy btn-sm" data-video-title="Graduation & Achievers Day" data-video-desc="Convocation procession, keynote speech, gold medal presentations, and proud parent testimonials.">&#9654; Watch Preview</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div><strong style="color:#fff; font-family:var(--font-serif);">C. Abdul Hakeem College of Engineering &amp; Technology</strong><p style="font-size:0.9rem; margin-top:10px;">Managed by MMES. Shaping future-ready engineers since 1998.</p></div>
+      <div><h4 class="footer-heading">Quick Links</h4><ul class="footer-links"><li><a href="about.html">About Us</a></li><li><a href="departments.html">Departments</a></li><li><a href="academics.html">Academics</a></li><li><a href="admissions.html">Admissions</a></li></ul></div>
+      <div><h4 class="footer-heading">Campus</h4><ul class="footer-links"><li><a href="faculty.html">Faculty</a></li><li><a href="facilities.html">Facilities</a></li><li><a href="events.html">Events</a></li><li><a href="login.html">Student Login</a></li></ul></div>
+      <div><h4 class="footer-heading">Contact Details</h4><ul class="footer-links"><li>Hakeem Nagar, Melvisharam, Ranipet - 632509</li><li>Phone: +91 4172 267387</li><li>Email: info@cahcet.edu.in</li></ul></div>
+    </div>
+    <div class="footer-bottom"><div class="container">&copy; 2026 CAHCET. All Rights Reserved.</div></div>
+  </footer>
+
+  <!-- Lightbox Modal -->
+  <div class="modal-backdrop" id="lightboxModal" role="dialog" aria-modal="true" aria-labelledby="lightboxCaption">
+    <div class="modal-box" style="max-width:780px;">
+      <div class="modal-head">
+        <h3 id="lightboxCaption">Campus Photo</h3>
+        <button type="button" class="modal-close" data-close-modal aria-label="Close lightbox">&times;</button>
+      </div>
+      <div class="modal-body" style="padding:14px;">
+        <img id="lightboxImg" src="banner.jpg" alt="Gallery Preview" style="width:100%; border-radius:10px; max-height:68vh; object-fit:cover;" />
+      </div>
+    </div>
+  </div>
+
+  <!-- Video Preview Modal -->
+  <div class="modal-backdrop" id="videoModal" role="dialog" aria-modal="true" aria-labelledby="videoModalTitle">
+    <div class="modal-box">
+      <div class="modal-head">
+        <h3 id="videoModalTitle">Campus Video</h3>
+        <button type="button" class="modal-close" data-close-modal aria-label="Close video">&times;</button>
+      </div>
+      <div class="modal-body">
+        <div style="background:linear-gradient(135deg, var(--navy-950), var(--navy-700)); color:#fff; border-radius:12px; padding:44px 24px; text-align:center; border:2px solid var(--gold-500); margin-bottom:16px;">
+          <div style="font-size:3rem; color:var(--gold-400);">&#9654;</div>
+          <p style="font-weight:700; margin-top:8px;">CAHCET Media Reel Player</p>
+          <p style="font-size:0.85rem; color:#cbd5e1; margin-top:4px;">HD Campus Documentary Stream Ready</p>
+        </div>
+        <p id="videoModalDesc" style="color:var(--text-secondary);"></p>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="searchModal" role="dialog" aria-modal="true" aria-labelledby="searchTitle">
+    <div class="modal-box"><div class="modal-head"><h3 id="searchTitle">&#128269; Search CAHCET Website</h3><button type="button" class="modal-close" data-close-modal>&times;</button></div><div class="modal-body"><input type="search" id="globalSearchInput" class="form-control" placeholder="Search departments, fees, syllabus..." /><div class="search-results-list" id="globalSearchResults"></div></div></div>
+  </div>
+  <button type="button" class="back-to-top" id="backToTop" aria-label="Back to top">&#8593;</button>
+  <script src="script.js"></script>
+  <script src="validation.js"></script>
+</body>
+</html>
